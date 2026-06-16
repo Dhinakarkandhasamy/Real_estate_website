@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeNest Realty | Luxury Real Estate</title>
+    <meta name="description" content="Discover luxury homes, apartments, and commercial properties with PrimeNest Realty.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-building-user"></i> PrimeNest
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#agents">Agents</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Contact Agent</a>
+            </div>
+            <div class="mobile-menu"><i class="fa-solid fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <h1>Find Your Dream Property Today</h1>
+            <p>Discover luxury homes, apartments, and commercial properties with PrimeNest Realty. Trusted by thousands of buyers and investors.</p>
+            <div class="hero-btns">
+                <a href="#properties" class="btn btn-primary">Browse Properties</a>
+                <a href="#contact" class="btn btn-secondary">Contact Agent</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="search-section" class="search-section">
+        <div class="container">
+            <form id="property-search" class="search-form fade-in">
+                <div class="form-group">
+                    <label>Property Type</label>
+                    <select id="search-type">
+                        <option value="all">All Types</option>
+                        <option value="villa">Villa</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="house">House</option>
+                        <option value="penthouse">Penthouse</option>
+                        <option value="commercial">Commercial</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Location</label>
+                    <input type="text" id="search-location" placeholder="e.g. Miami, New York">
+                </div>
+                <div class="form-group">
+                    <label>Min Price</label>
+                    <input type="number" id="search-min-price" placeholder="$0" step="10000">
+                </div>
+                <div class="form-group">
+                    <label>Max Price</label>
+                    <input type="number" id="search-max-price" placeholder="Any" step="10000">
+                </div>
+                <div class="form-group">
+                    <label>Bedrooms</label>
+                    <select id="search-beds">
+                        <option value="any">Any</option>
+                        <option value="2">2+</option>
+                        <option value="3">3+</option>
+                        <option value="4">4+</option>
+                        <option value="5">5+</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="properties" class="properties section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Featured Properties</h2>
+                <p>Explore our handpicked selection of premium real estate</p>
+            </div>
+            
+            <div class="property-grid" id="property-grid">
+                <article class="property-card fade-in" data-type="villa" data-location="miami" data-price="850000" data-beds="4">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80"
+                             alt="Luxury Family Villa">                        
+                             <span class="price-badge">$850,000</span>
+                    </div>
+                    <div class="property-info">
+                        <h3>Luxury Family Villa</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Miami, Florida</p>
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 2,800 Sq Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+
+                <article class="property-card fade-in" data-type="apartment" data-location="new york" data-price="420000" data-beds="2">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern City Apartment">
+                        <span class="price-badge">$420,000</span>
+                    </div>
+                    <div class="property-info">
+                        <h3>Modern City Apartment</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> New York, NY</p>
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 1,200 Sq Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+
+                <article class="property-card fade-in" data-type="house" data-location="california" data-price="1250000" data-beds="5">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Beachfront Residence">
+                        <span class="price-badge">$1,250,000</span>
+                    </div>
+                    <div class="property-info">
+                        <h3>Beachfront Residence</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> California</p>
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 4,500 Sq Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+
+                <article class="property-card fade-in" data-type="penthouse" data-location="chicago" data-price="980000" data-beds="3">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Penthouse">
+                        <span class="price-badge">$980,000</span>
+                    </div>
+                    <div class="property-info">
+                        <h3>Luxury Penthouse</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Chicago</p>
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 2,000 Sq Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+
+                <article class="property-card fade-in" data-type="house" data-location="texas" data-price="550000" data-beds="4">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Suburban Family Home">
+                        <span class="price-badge">$550,000</span>
+                    </div>
+                    <div class="property-info">
+                        <h3>Suburban Family Home</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Texas</p>
+                        <div class="features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 2,500 Sq Ft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+
+                <article class="property-card fade-in" data-type="commercial" data-location="los angeles" data-price="1500000" data-beds="0">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Commercial Office Space">
+                        <span class="price-badge">$1,500,000</span>
+                    </div>
+                    <div class="property-info">
+                        <h3>Commercial Office Space</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Los Angeles</p>
+                        <div class="features">
+                            <span><i class="fa-solid fa-ruler-combined"></i> 8,000 Sq Ft</span>
+                            <span><i class="fa-solid fa-briefcase"></i> Prime Business District</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">View Details</a>
+                    </div>
+                </article>
+            </div>
+            <div id="no-results" class="no-results hidden">No properties match your search criteria.</div>
+        </div>
+    </section>
+
+    <section class="statistics section-padding">
+        <div class="container stats-grid">
+            <div class="stat-item fade-in">
+                <h3 class="counter" data-target="2500">0</h3><span>+</span>
+                <p>Properties Sold</p>
+            </div>
+            <div class="stat-item fade-in">
+                <h3 class="counter" data-target="1200">0</h3><span>+</span>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item fade-in">
+                <h3 class="counter" data-target="15">0</h3><span>+</span>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item fade-in">
+                <h3 class="counter" data-target="50">0</h3><span>+</span>
+                <p>Expert Agents</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <div class="container about-container">
+            <div class="about-content fade-in">
+                <h2>About PrimeNest Realty</h2>
+                <p>PrimeNest Realty has helped thousands of clients buy, sell, and invest in premium real estate properties. With over 15 years of industry experience, our team provides expert guidance and personalized service.</p>
+                <a href="#contact" class="btn btn-primary mt-2">Learn More</a>
+            </div>
+            <div class="about-img fade-in">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About PrimeNest">
+            </div>
+        </div>
+    </section>
+
+    <section id="agents" class="agents section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Our Expert Agents</h2>
+                <p>Meet the dedicated professionals ready to assist you</p>
+            </div>
+            <div class="agent-grid">
+                <div class="agent-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Michael Anderson">
+                    <div class="agent-info">
+                        <h4>Michael Anderson</h4>
+                        <p class="role">Senior Real Estate Consultant</p>
+                        <p class="exp">12 Years Experience</p>
+                        <div class="agent-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                        <a href="#contact" class="btn btn-outline btn-sm">Contact</a>
+                    </div>
+                </div>
+                <div class="agent-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Jessica Parker">
+                    <div class="agent-info">
+                        <h4>Jessica Parker</h4>
+                        <p class="role">Luxury Property Specialist</p>
+                        <p class="exp">10 Years Experience</p>
+                        <div class="agent-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                        <a href="#contact" class="btn btn-outline btn-sm">Contact</a>
+                    </div>
+                </div>
+                <div class="agent-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="David Wilson">
+                    <div class="agent-info">
+                        <h4>David Wilson</h4>
+                        <p class="role">Commercial Property Advisor</p>
+                        <p class="exp">8 Years Experience</p>
+                        <div class="agent-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                        <a href="#contact" class="btn btn-outline btn-sm">Contact</a>
+                    </div>
+                </div>
+                <div class="agent-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Emily Roberts">
+                    <div class="agent-info">
+                        <h4>Emily Roberts</h4>
+                        <p class="role">Residential Sales Expert</p>
+                        <p class="exp">7 Years Experience</p>
+                        <div class="agent-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                        <a href="#contact" class="btn btn-outline btn-sm">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Client Testimonials</h2>
+                <p>What our clients say about us</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p>"PrimeNest Realty helped us find our dream home. Outstanding service from start to finish."</p>
+                    <h4>- Sarah Thompson</h4>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p>"Professional team and excellent property options. Highly recommended."</p>
+                    <h4>- James Miller</h4>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p>"The entire buying process was smooth and stress-free."</p>
+                    <h4>- Olivia Carter</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq section-padding">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-container fade-in">
+                <div class="faq-item">
+                    <div class="faq-question">Q: Do you help first-time buyers? <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="faq-answer">A: Yes, our team guides clients through every step of the buying process.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Q: Can I schedule property viewings? <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="faq-answer">A: Absolutely. Contact our agents to arrange a viewing.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Q: Do you assist with commercial properties? <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="faq-answer">A: Yes, we handle residential and commercial real estate transactions.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <div class="container contact-container">
+            <div class="contact-info fade-in">
+                <h2>Get In Touch</h2>
+                <p>Ready to start your real estate journey? Contact us today.</p>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 234-5678</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@primenestrealty.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>450 Park Avenue,<br>New York, NY 10022,<br>United States</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrap fade-in">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="interest" required>
+                            <option value="">Property Interest</option>
+                            <option value="buy">Buying</option>
+                            <option value="sell">Selling</option>
+                            <option value="invest">Investing</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Request Consultation</button>
+                    <div id="form-message" class="form-message hidden">Thank you! Your request has been sent successfully.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-building-user"></i> PrimeNest Realty</h3>
+                <p>Your trusted partner in luxury real estate, providing unparalleled service and exclusive property access.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#properties">Properties</a></li>
+                    <li><a href="#agents">Agents</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Social Media</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PrimeNest Realty. All Rights Reserved.</p>
+            <p class="demo-text">Demo project created for portfolio purposes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
